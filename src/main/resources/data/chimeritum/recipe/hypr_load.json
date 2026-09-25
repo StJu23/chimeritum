@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key":{
+    "#": {
+      "item": "minecraft:nether_star"
+    },
+    "@": {
+      "item": "chimeritum:bloodshot_alloy"
+    },
+    "!": {
+      "item": "chimeritum:fallen_effigy"
+    },
+    "$": {
+      "item": "minecraft:nehterite_ingot"
+    },
+    "%": {
+      "item": "chimeritum:befazing_bouqueloom"
+    }
+  },
+  "pattern": [
+    "$#$",
+    "$%$",
+    "$!$"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimeritum:hypr_load"
+  }
+}

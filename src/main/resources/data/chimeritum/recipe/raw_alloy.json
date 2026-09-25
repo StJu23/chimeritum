@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 1000,
+  "experience": 12,
+  "group": "chimeritum",
+  "ingredient":
+    {
+      "item": "chimeritum:sunfire_block"
+    },
+  "result": {
+    "id": "chimeritum:raw_alloy"
+  }
+}

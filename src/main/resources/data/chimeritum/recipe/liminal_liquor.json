@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key":{
+    "#": {
+      "item": "chimeritum:blooming_befall"
+    },
+    "@": {
+      "item": "minecraft:potion"
+    },
+    "!": {
+      "item": "chimeritum:raw_alloy"
+    }
+  },
+  "pattern": [
+    "!#!",
+    " # ",
+    " @ "
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimeritum:liminal_liquor"
+  }
+}

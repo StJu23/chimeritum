@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key":{
+    "#": {
+      "item": "minecraft:ghast_tear"
+    },
+    "@": {
+      "item": "chimeritum:blooming_befall"
+    },
+    "!": {
+      "item": "chimeritum:fallen_effigy"
+    },
+    "$": {
+      "item": "chimeritum:blazing_bouquet"
+    }
+  },
+  "pattern": [
+    "###",
+    "@ $",
+    "#!#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimeritum:befazing_bouqueloom"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key":{
+    "#": {
+      "item": "minecraft:sculk"
+    },
+    "@": {
+      "item": "minecraft:cornflower"
+    },
+    "!": {
+      "item": "minecraft:sculk_catalyst"
+    }
+  },
+  "pattern": [
+    "###",
+    "#@#",
+    "#!#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimeritum:blooming_befall"
+  }
+}

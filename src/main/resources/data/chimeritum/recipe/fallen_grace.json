@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:soul_sand"
+    },
+    "!": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "@": {
+      "item": "chimeritum:fallen_effigy"
+    },
+    "$": {
+      "item": "minecraft:gold_block"
+    }
+  },
+  "pattern": [
+    "#@#",
+    "$!$",
+    "#$#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chimeritum:fallen_grace"
+  }
+}
