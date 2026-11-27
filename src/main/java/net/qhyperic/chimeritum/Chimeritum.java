@@ -3,6 +3,8 @@ package net.qhyperic.chimeritum;
 import net.fabricmc.api.ModInitializer;
 
 import net.qhyperic.chimeritum.block.ModBlocks;
+import net.qhyperic.chimeritum.enchantment.ModEnchantments;
+import net.qhyperic.chimeritum.enchantment.ModEnchantmentsEffects;
 import net.qhyperic.chimeritum.item.ModItemGroups;
 import net.qhyperic.chimeritum.item.ModItems;
 import org.slf4j.Logger;
@@ -18,6 +20,6 @@ public class Chimeritum implements ModInitializer {
 		ModItemGroups.registerItemGroups();
 		ModBlocks.registerModBlocks();
 		ModItems.registerModItems();
-
+		ModEnchantmentsEffects.registerEnchantmentEffects();
 	}
 }

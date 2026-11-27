@@ -1,11 +1,14 @@
 package net.qhyperic.chimeritum.item;
 
 import net.minecraft.item.Item;
+import net.minecraft.item.SwordItem;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import net.qhyperic.chimeritum.Chimeritum;
 import net.qhyperic.chimeritum.item.custom.souflame_totemItem;
+
+import java.util.logging.Handler;
 
 public class ModItems {
 
@@ -17,7 +20,7 @@ public class ModItems {
 
     public static final Item BLOODSHOT_ALLOY = registerItem( "bloodshot_alloy", new Item(new Item.Settings()));
 
-    public static final Item SOULFIRE_TOTEM = registerItem("soulfire_totem", new souflame_totemItem(new Item.Settings().maxCount(1).maxDamage(32)));
+    public static final Item SOULFIRE_TOTEM = registerItem("soulflame_totem", new souflame_totemItem(new Item.Settings().maxCount(1).maxDamage(320)));
 
     public static  final Item BLOOMING_BEFALL = registerItem("blooming_befall", new Item(new Item.Settings().maxCount(16)));
 
