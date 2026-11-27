@@ -20,9 +20,9 @@ public class souflame_totemItem extends Item {
 
     private static final Map<Block, Block>  SOULFLAME_TOTEM_MAP =
             Map.of(
-                Blocks.STONE, Blocks.END_GATEWAY
-
-
+                    Blocks.STONE, Blocks.COAL_ORE, Blocks.COAL_ORE, Blocks.DEEPSLATE_COAL_ORE, Blocks.DEEPSLATE_COAL_ORE, Blocks.COAL_BLOCK, Blocks.COAL_BLOCK, Blocks.IRON_ORE,
+                    Blocks.IRON_ORE, Blocks.DEEPSLATE_IRON_ORE, Blocks.DEEPSLATE_IRON_ORE, Blocks.IRON_BLOCK,Blocks.IRON_BLOCK, Blocks.DIAMOND_ORE,
+                    Blocks.DIAMOND_ORE, Blocks.DEEPSLATE_DIAMOND_ORE, Blocks.DEEPSLATE_DIAMOND_ORE, Blocks.DIAMOND_BLOCK, Blocks.DIAMOND_BLOCK, Blocks.ANCIENT_DEBRIS
 
             );
 
