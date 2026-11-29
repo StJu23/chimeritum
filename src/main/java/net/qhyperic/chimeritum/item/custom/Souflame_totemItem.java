@@ -11,12 +11,11 @@ import net.minecraft.sound.SoundCategory;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.ActionResult;
 import net.minecraft.world.World;
-import net.qhyperic.chimeritum.Chimeritum;
 
 import java.util.Map;
 
 
-public class souflame_totemItem extends Item {
+public class Souflame_totemItem extends Item {
 
     private static final Map<Block, Block>  SOULFLAME_TOTEM_MAP =
             Map.of(
@@ -26,7 +25,7 @@ public class souflame_totemItem extends Item {
 
             );
 
-    public souflame_totemItem(Settings settings) {
+    public Souflame_totemItem(Settings settings) {
         super(settings);
     }
 

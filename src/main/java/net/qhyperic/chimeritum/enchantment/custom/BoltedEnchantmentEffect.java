@@ -36,17 +36,18 @@ public record BoltedEnchantmentEffect() implements EnchantmentEntityEffect {
             user.damage(user.getDamageSources().lightningBolt(), r);
         }
         if (level == 3) {
+            EntityType.LIGHTNING_BOLT.spawn(world, user.getBlockPos(), SpawnReason.TRIGGERED);
             int r = world.getRandom().nextBetween(1, 20);
-            int res = r*5;
+            int res = r*2;
 
             user.timeUntilRegen=0;
             user.damage(user.getDamageSources().lightningBolt(), res);
-            if (res >= 1) {
+            if (res >= 40) {
                 world.getServer().getPlayerManager().broadcast(Text.literal("Max Hit!"), false);
                 world.playSound(null, user.getBlockPos(), SoundEvents.BLOCK_ANVIL_LAND, SoundCategory.PLAYERS, 1500, 0.5f);
-                world.spawnParticles(ParticleTypes.SOUL,  user.getX(),user.getY()+2,user.getZ(),100000,0.3,1000,0.3,0.02);
-                world.spawnParticles(ParticleTypes.GLOW_SQUID_INK,  user.getX(),user.getY(),user.getZ(),100,0.7, 0.2,0.7,0.03);
-                world.spawnParticles(ParticleTypes.SOUL_FIRE_FLAME,  user.getX(),user.getY()+0.1,user.getZ(),10000,2.3,0,2.3,0.04);
+                world.spawnParticles(ParticleTypes.SOUL,  user.getX(),user.getY()+2,user.getZ(),1000,0.3,1000,0.3,0.02);
+                world.spawnParticles(ParticleTypes.GLOW_SQUID_INK,  user.getX(),user.getY(),user.getZ(),1,0, -0.2,0,0.03);
+                world.spawnParticles(ParticleTypes.SOUL_FIRE_FLAME,  user.getX(),user.getY()+0.1,user.getZ(),1000,0.3,1.3,0.3,0.04);
             }
 
             else {

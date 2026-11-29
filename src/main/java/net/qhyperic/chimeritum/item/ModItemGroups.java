@@ -28,6 +28,8 @@ public class ModItemGroups {
                         entries.add(BLAZING_BOUQUET);
                         entries.add(BEFAZING_BOUQUELOOM);
                         entries.add(HYPR_LOAD);
+                        entries.add(EXPERIENCED_ORB);
+                        entries.add(TERMINATOR);
                     }).build());
 
 
