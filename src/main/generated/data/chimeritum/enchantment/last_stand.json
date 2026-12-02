@@ -1,0 +1,48 @@
+{
+  "anvil_cost": 8,
+  "description": {
+    "bold": true,
+    "color": "light_purple",
+    "translate": "enchantment.chimeritum.last_stand"
+  },
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "chimeritum:last_stand"
+        }
+      }
+    ]
+  },
+  "exclusive_set": [
+    "chimeritum:combo",
+    "chimeritum:inferno",
+    "chimeritum:one_for_all",
+    "chimeritum:soul_eater",
+    "chimeritum:swarm",
+    "chimeritum:fatal_tempo",
+    "chimeritum:ultimate_jerry",
+    "chimeritum:ultimate_wise",
+    "chimeritum:duplex",
+    "chimeritum:rend",
+    "chimeritum:last_stand",
+    "chimeritum:legion",
+    "chimeritum:no_pain_no_gain",
+    "chimeritum:refrigerate"
+  ],
+  "max_cost": {
+    "base": 30,
+    "per_level_above_first": 10
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 10
+  },
+  "primary_items": "#minecraft:enchantable/chest_armor",
+  "slots": [
+    "chest"
+  ],
+  "supported_items": "#minecraft:enchantable/chest_armor",
+  "weight": 1
+}

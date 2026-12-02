@@ -78,6 +78,8 @@ public class ModEnchantments {
                         EnchantmentEffectTarget.ATTACKER,
                             new LimboEnchantmentEffect()));
 
+        // All the Skyblock-style weapon enchants live in their own file
+        ModSBEnchantments.bootstrap(registerable);
 
     }
 

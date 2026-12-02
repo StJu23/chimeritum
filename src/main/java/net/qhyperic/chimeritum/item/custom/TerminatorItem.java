@@ -29,6 +29,7 @@ public class TerminatorItem extends BowItem {
                 ArrowEntity arrow = new ArrowEntity(world, user, new ItemStack(Items.ARROW), stack);
                 arrow.setVelocity(user, user.getPitch(), user.getYaw() + angle, 0f, 3.0f, 0f);
                 world.spawnEntity(arrow);
+                arrow.setDamage(100 / 3.0);
             }
         }
 

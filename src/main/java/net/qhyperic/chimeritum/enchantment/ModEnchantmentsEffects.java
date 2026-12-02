@@ -24,6 +24,7 @@ public class ModEnchantmentsEffects {
 
     public static void registerEnchantmentEffects() {
         Chimeritum.LOGGER.info("Registering Mod Enchantment Effects" + Chimeritum.MOD_ID);
+        ModSBEnchantmentEffects.registerSBEnchantmentEffects();
 
 
     }

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "chimeritum:item/term_normal"
+  },
+  "overrides": [
+    { "predicate": { "pulling": 1 },              "model": "chimeritum:item/term_drawn1" },
+    { "predicate": { "pulling": 1, "pull": 0.65 }, "model": "chimeritum:item/term_drawn2" },
+    { "predicate": { "pulling": 1, "pull": 0.9 },  "model": "chimeritum:item/term_drawn3" }
+  ]
+}

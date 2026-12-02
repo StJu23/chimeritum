@@ -1,0 +1,6 @@
+{
+  "parent": "chimeritum:item/terminator",
+  "textures": {
+    "layer0": "chimeritum:item/term_drawn3"
+  }
+}
